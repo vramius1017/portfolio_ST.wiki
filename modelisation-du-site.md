@@ -1,0 +1,1 @@
+determine le besoin , le type de site , les outils , la base de donnees et la techde codage.
